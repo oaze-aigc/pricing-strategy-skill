@@ -1,0 +1,6 @@
+name: "pricing_strategy"
+title: "定价策略"
+description: "触发词「帮我定价」。电商定价策略：基于成本结构、竞品价格带、价格锚点与SKU梯度、活动价与日常价关系制定定价表，含利润测算与调价规则，杜绝虚构原价与价格欺诈。适用于淘宝/京东/拼多多/抖音小店的商品定价与大促定价。"
+category: "Work and knowledge"
+include_in_prompt: true
+version: "0.1.0"
